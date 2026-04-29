@@ -1,0 +1,130 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.calculator {
+  width: 320px;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 24px;
+  padding: 20px;
+  box-shadow:
+    0 25px 45px rgba(0, 0, 0, 0.4),
+    0 0 0 1px rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.display {
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 16px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  min-height: 100px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  justify-content: flex-end;
+  gap: 6px;
+  overflow: hidden;
+}
+
+.expression {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 14px;
+  min-height: 20px;
+  word-break: break-all;
+  text-align: right;
+}
+
+.result {
+  color: #ffffff;
+  font-size: 42px;
+  font-weight: 300;
+  word-break: break-all;
+  text-align: right;
+  transition: font-size 0.1s;
+}
+
+.result.small {
+  font-size: 28px;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.btn {
+  border: none;
+  border-radius: 14px;
+  height: 65px;
+  font-size: 20px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  outline: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn:active {
+  transform: scale(0.94);
+}
+
+.btn-number {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.btn-number:hover {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.btn-operator {
+  background: rgba(82, 130, 255, 0.25);
+  color: #6ea8ff;
+}
+
+.btn-operator:hover {
+  background: rgba(82, 130, 255, 0.4);
+}
+
+.btn-clear {
+  background: rgba(255, 100, 100, 0.2);
+  color: #ff8080;
+}
+
+.btn-clear:hover {
+  background: rgba(255, 100, 100, 0.35);
+}
+
+.btn-equals {
+  background: linear-gradient(135deg, #5282ff, #8b5cf6);
+  color: #ffffff;
+  box-shadow: 0 4px 15px rgba(82, 130, 255, 0.4);
+}
+
+.btn-equals:hover {
+  box-shadow: 0 6px 20px rgba(82, 130, 255, 0.6);
+  filter: brightness(1.1);
+}
+
+.btn-zero {
+  grid-column: span 2;
+}
+
+.error {
+  color: #ff6b6b;
+  font-size: 22px;
+}
